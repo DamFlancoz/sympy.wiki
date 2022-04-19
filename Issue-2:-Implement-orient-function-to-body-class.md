@@ -25,3 +25,8 @@ Each function checks to see if the parent is a Body class type or a ReferenceFra
 parent frame.
 
 It then uses the parent frame function to orient
+
+
+## Tests
+
+Added 5 tests to sympy/physics/mechanics/tests/test_body.py to add coverage to the new functions added to sympy/physics/mechanics/body.py
