@@ -1,1 +1,1 @@
-Welcome to the sympy wiki!
+According to their documentation [here](https://docs.sympy.org/dev/guides/getting_started/index.html), SymPy is a Python library for dealing with symbolic mathematics. It aims to become a full-featured computer algebra system while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python.
