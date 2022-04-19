@@ -4,9 +4,9 @@ Responsibility: Dylan Kemp
 
 Since Body and ReferenceFrame are analogous , all the orient functions should be added to class body so that we can simply do:
 
-`>>> A = Body('A')
->>> B = Body('B')
->>> A.orent_axis(B, axis , angle)`
+`>>> A = Body('A')`
+`>>> B = Body('B')`
+`>>> A.orent_axis(B, axis , angle)`
 
 ## Proposed Solutions
 
