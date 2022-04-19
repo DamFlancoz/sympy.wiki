@@ -8,7 +8,7 @@ Since Body and ReferenceFrame are analogous , all the orient functions should be
 `>>> B = Body('B')`  
 `>>> A.orent_axis(B, axis , angle)`  
 
-## Proposed Solutions
+##Solution
 
 This issue is can be solved by adding the orient functions from ReferenceFrame to Body class that reference the frame
 The five functions to be added are:
@@ -21,3 +21,5 @@ orient_quaternion
 
 These functions are used to change the same type of orientation used by the frame
 
+Each function checks to see if the parent is a Body class type or a ReferenceFrame class type in order to correctly find and select the
+parent frame.
