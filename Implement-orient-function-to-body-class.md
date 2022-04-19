@@ -23,3 +23,5 @@ These functions are used to change the same type of orientation used by the fram
 
 Each function checks to see if the parent is a Body class type or a ReferenceFrame class type in order to correctly find and select the
 parent frame.
+
+It then uses the parent frame function to orient
