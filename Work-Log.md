@@ -9,4 +9,5 @@ Everyone got finds issues which are doable in both CPython and Sympy repos. Symp
 
 April 18th Monday,
 Daman - Finished my issue, added project description and completed Issue 1's wiki page.
+
 dylan - finished issue/updatewiki
