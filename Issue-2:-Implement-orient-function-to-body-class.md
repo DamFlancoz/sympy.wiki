@@ -10,7 +10,7 @@ Since Body and ReferenceFrame are analogous , all the orient functions should be
 
 ## Solution
 
-This issue is can be solved by adding the orient functions from ReferenceFrame to Body class that reference the frame
+This issue is can be solved by adding the orient functions from ReferenceFrame to Body class that reference the frame  
 The five functions to be added are:
 
 orient_axis  
